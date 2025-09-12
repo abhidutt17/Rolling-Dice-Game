@@ -79,11 +79,11 @@ function resetGame() {
   // clear spans + classes
   player1.querySelectorAll("span").forEach(s => {
     s.textContent = "";
-    s.classList.remove("winner", "loser");
+    s.classList.remove("winner", "loser","draw");
   });
   player2.querySelectorAll("span").forEach(s => {
     s.textContent = "";
-    s.classList.remove("winner", "loser");
+    s.classList.remove("winner", "loser","draw");
   });
 
   // reset state/UI
